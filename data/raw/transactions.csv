@@ -1,0 +1,11 @@
+transaction_id,customer,amount,transaction_date
+TX001,Ama Mensah,500,2026-12-01
+TX002,Kofi Asare,750,2026-12-02
+TX003,Yaw Boateng,abc,2026-12-02
+TX004,,300,2026-12-03
+TX005,Abena Owusu,-200,2026-12-04
+TX006,Kojo Mensah,1200,2026-12-05
+TX007,Akosua Addo,0,2026-12-06
+TX008, Kwame Osei ,450,2026-12-07
+TX009,Efua Arthur,850,2026-12-08
+TX010,Daniel Tetteh,600,2026-12-09
