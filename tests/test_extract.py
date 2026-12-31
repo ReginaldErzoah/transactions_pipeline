@@ -21,4 +21,18 @@ def test_extract_transactions(tmp_path:Path):
     assert transactions[0]["transaction_id"] == "TX001"
     assert transactions[1]["customer"] == "Kofi Asare"
 
-    
+
+def test_extract_empty(tmp_path:Path):
+    file_path = tmp_path/"empty.csv"
+
+    fieldnames = ["transaction_id","customer","amount","transaction_date"]
+
+    with file_path.open("w",encoding="utf-8",newline="") as file:
+        writer = csv.DictWriter(file,fieldnames=fieldnames)
+
+        writer.writeheader()
+
+    transactions = extract_transactions(file_path)
+    assert transactions == []
+
+
