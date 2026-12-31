@@ -54,6 +54,7 @@ def test_extract_empty(tmp_path: Path):
         transactions = extract_transactions(file_path)
 
         assert len(transactions) == 0
+        assert transactions == []
 
 
 def test_extract_missing(tmp_path: Path):
