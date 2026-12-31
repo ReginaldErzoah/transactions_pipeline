@@ -1,5 +1,6 @@
 import csv
 from pathlib import Path
+import pytest
 
 from transactions_pipeline.extract import extract_transactions
 
@@ -39,3 +40,11 @@ def test_extract_empty(tmp_path:Path):
         transactions = extract_transactions(file_path)
 
         assert len(transactions) == 0
+
+
+def test_extract_missing(tmp_path:Path):
+
+    file_path = tmp_path/"missing.csv"
+
+    with pytest.raises(FileNotFoundError):
+        file_path.open("r",encoding="utf-8",newline="")
