@@ -21,6 +21,7 @@ def test_validate_transactions():
     assert valid_transactions[0]["customer"] == "Ama Mensah"
 
     valid_ids = [transaction["transaction_id"] for transaction in valid_transactions]
-    assert valid_ids ==["TX001","TX008"]
+    assert valid_ids == ["TX001","TX008"]
 
-    
+    invalid_ids = [transaction.get("transaction_id") for transaction in invalid_transactions]
+    assert invalid_ids == ["TX002",None,"TX004","TX005","TX006","TX007"]
