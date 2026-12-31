@@ -11,17 +11,17 @@ def standardise_date(date_value: str) -> str:
 
 
 def transform_transactions(
-    transactions: list[dict[str, str]]) -> list[dict[str, str | float]]:
+    transactions: list[dict[str, str]],
+) -> list[dict[str, str | float]]:
 
     transformed_transactions = []
 
     for transaction in transactions:
-
         transformed_transaction = {
             "transaction_id": transaction["transaction_id"].strip(),
             "customer": transaction["customer"].strip(),
             "amount": float(transaction["amount"]),
-            "transaction_date": standardise_date(transaction["transaction_date"])
+            "transaction_date": standardise_date(transaction["transaction_date"]),
         }
 
         transformed_transactions.append(transformed_transaction)
