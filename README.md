@@ -2,6 +2,8 @@
 
 A simple Python data engineering practice project that extracts transaction records from a CSV file, validates and transforms the data, and loads the cleaned records into a new CSV file.
 
+Data used is a synthetic data designed to depict real world occurrances for practice purposes only.
+
 ## Project Overview
 
 The pipeline processes transaction data through four main stages:
